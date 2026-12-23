@@ -80,14 +80,14 @@ Installing **EVER** is just as easy as before:
 
 1. Download the latest release from the [releases page](https://github.com/MiffedLyric559/gta5-extended-video-export-Community-Edition/releases)
 2. Install [ScriptHookV](http://www.dev-c.com/gtav/scripthookv/)
-3. Install [Reshade](https://reshade.me/)
+3. Install [Reshade](https://reshade.me/) 6.6.1 or newer, using the "with full add-on support" download
 4. Unzip the latest release and place the contents in your GTA V installation folder
 5. Start GTA V and either edit the `ExtendedVideoExport.ini` file located in the `EVE` folder in GTA V or press the `Home` button and navigate to `addons` to adjust settings.
 
 #### For FiveM:
 
 1. Download the latest release from the [releases page](https://github.com/MiffedLyric559/gta5-extended-video-export-Community-Edition/releases)
-2. Install [Reshade](https://reshade.me/)
+2. Install [Reshade](https://reshade.me/) 6.6.1 or newer, using the "with full add-on support" download
 3. Press: `Windows + R` and type: `%localappdata%\FiveM` and press `Enter`.
 4. Navigate into the `FiveM Application` and go to the `plugins` folder.
 5. Unzip the latest release and place the contents into the `plugins` folder.
